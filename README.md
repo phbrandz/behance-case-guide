@@ -31,12 +31,14 @@ No guide guarantees a feature or a viral project. This one organizes what actual
 
 **Main rule:** always build as a draft and publish only after reviewing. Before creating a new project, check whether it already exists in your drafts or published work.
 
+## Files
+- `SKILL.md`: the full guide in English
+- `SKILL.pt.md`: the full guide in Portuguese
+
 ## Made by
 **PH Brandz**, a branding studio in Goiânia, Brazil. Projects on Behance: https://www.behance.net/phbrandz. Contact: https://phbrandz.com.br
 
 Use it, adapt it and share it. If you find a new editor error, open an issue or send a pull request.
-
-> Note: `SKILL.md` is currently written in Portuguese. An English version is planned.
 
 ---
 
@@ -48,6 +50,6 @@ Um guia (skill) gratuito e aberto que ensina a sua IA (Claude Code e similares) 
 
 **Por que usar:** economiza horas, evita rascunho duplicado, tudo fica como rascunho para você revisar e funciona com ou sem IA.
 
-**Como usar:** copie o `SKILL.md` para `~/.claude/skills/behance-case/` e peça "monte meu projeto no Behance como rascunho". Sem IA, leia o `SKILL.md` como um manual.
+**Como usar:** copie o `SKILL.md` (inglês) ou o `SKILL.pt.md` (português) para `~/.claude/skills/behance-case/SKILL.md` e peça "monte meu projeto no Behance como rascunho". Sem IA, leia o guia como um manual.
 
 Feito pela **PH Brandz**, estúdio de branding em Goiânia, Brasil.
